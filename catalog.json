@@ -1,11 +1,12 @@
 {
-  "version": 19,
+  "version": 20,
   "cards": [
     {
       "id": "7eleven",
       "name": "7-Eleven",
       "logo": "7eleven.png",
       "color": "#FF6600",
+      "category": "supermarket",
       "aliases": [
         "7 eleven",
         "7-eleven",
@@ -17,6 +18,7 @@
       "name": "Action",
       "logo": "action.png",
       "color": "#E30613",
+      "category": "department",
       "aliases": [
         "action"
       ]
@@ -26,6 +28,7 @@
       "name": "Adidas",
       "logo": "adidas.png",
       "color": "#F2F2F2",
+      "category": "sport",
       "aliases": [
         "adidas",
         "adidas club",
@@ -39,6 +42,7 @@
       "name": "Albertsons",
       "logo": "albertsons.png",
       "color": "#E31837",
+      "category": "supermarket",
       "aliases": [
         "albertsons"
       ]
@@ -48,6 +52,7 @@
       "name": "Aldi",
       "logo": "aldi.png",
       "color": "#0000C8",
+      "category": "supermarket",
       "aliases": [
         "aldi"
       ]
@@ -57,6 +62,7 @@
       "name": "Ange",
       "logo": "ange.png",
       "color": "#000000",
+      "category": "restaurant",
       "aliases": [
         "ange",
         "boulangerie ange",
@@ -69,6 +75,7 @@
       "name": "Armand Thiery",
       "logo": "armand_thiery.png",
       "color": "#FFFFFF",
+      "category": "fashion",
       "aliases": [
         "armand thiery",
         "armand thierry",
@@ -83,6 +90,7 @@
       "name": "Auchan",
       "logo": "auchan.png",
       "color": "#F2F2F2",
+      "category": "supermarket",
       "aliases": [
         "auchan",
         "auchan supermarket",
@@ -94,6 +102,7 @@
       "name": "Bath & Body Works",
       "logo": "bath_and_body_works.png",
       "color": "#00704A",
+      "category": "beauty",
       "aliases": [
         "bath and body works",
         "bbw"
@@ -104,6 +113,7 @@
       "name": "Beauty Success",
       "logo": "beauty_success.png",
       "color": "#FFFFFF",
+      "category": "beauty",
       "aliases": [
         "beauty success",
         "beautysuccess",
@@ -116,6 +126,7 @@
       "name": "Best Buy",
       "logo": "best_buy.png",
       "color": "#0046BE",
+      "category": "electronics",
       "aliases": [
         "best buy",
         "bestbuy"
@@ -126,6 +137,7 @@
       "name": "Biocoop",
       "logo": "biocoop.png",
       "color": "#6B9E3A",
+      "category": "supermarket",
       "aliases": [
         "biocoop"
       ]
@@ -135,6 +147,7 @@
       "name": "BIOK",
       "logo": "biok.png",
       "color": "#F5F0E6",
+      "category": "supermarket",
       "aliases": [
         "biok",
         "bio k",
@@ -147,6 +160,7 @@
       "name": "Boulanger",
       "logo": "boulanger.png",
       "color": "#0066B3",
+      "category": "electronics",
       "aliases": [
         "boulanger"
       ]
@@ -156,6 +170,7 @@
       "name": "Bouygues Telecom",
       "logo": "bouygues.png",
       "color": "#0091D4",
+      "category": "services",
       "aliases": [
         "bouygues",
         "bouygues telecom"
@@ -166,6 +181,7 @@
       "name": "Brico Dépôt",
       "logo": "brico_depot.png",
       "color": "#E30613",
+      "category": "home",
       "aliases": [
         "brico depot",
         "brico dépôt"
@@ -176,6 +192,7 @@
       "name": "Burger King",
       "logo": "burger_king.png",
       "color": "#F4E9DB",
+      "category": "restaurant",
       "aliases": [
         "burger king",
         "bk"
@@ -186,6 +203,7 @@
       "name": "C&A",
       "logo": "c_and_a.png",
       "color": "#003DA5",
+      "category": "fashion",
       "aliases": [
         "c&a",
         "c and a",
@@ -197,6 +215,7 @@
       "name": "Carrefour",
       "logo": "carrefour.png",
       "color": "#F2F2F2",
+      "category": "supermarket",
       "aliases": [
         "carrefour",
         "carrefour market",
@@ -210,6 +229,7 @@
       "name": "Casino",
       "logo": "casino.png",
       "color": "#E30613",
+      "category": "supermarket",
       "aliases": [
         "casino",
         "casino shop",
@@ -221,6 +241,7 @@
       "name": "Casti Prix",
       "logo": "casti_prix.png",
       "color": "#FFFFFF",
+      "category": "home",
       "aliases": [
         "casti prix",
         "castiprix",
@@ -232,6 +253,7 @@
       "name": "Castorama",
       "logo": "castorama.png",
       "color": "#0033A0",
+      "category": "home",
       "aliases": [
         "castorama",
         "casto"
@@ -242,6 +264,7 @@
       "name": "Cdiscount",
       "logo": "cdiscount.png",
       "color": "#1A1A1A",
+      "category": "electronics",
       "aliases": [
         "cdiscount",
         "c discount"
@@ -252,6 +275,7 @@
       "name": "Celio",
       "logo": "celio.png",
       "color": "#1A1A1A",
+      "category": "fashion",
       "aliases": [
         "celio"
       ]
@@ -261,6 +285,7 @@
       "name": "CH Libourne",
       "logo": "ch_libourne.png",
       "color": "#FFFFFF",
+      "category": "health",
       "aliases": [
         "ch libourne",
         "ch robert boulin",
@@ -287,6 +312,7 @@
       "name": "Chick-fil-A",
       "logo": "chick_fil_a.png",
       "color": "#E51636",
+      "category": "restaurant",
       "aliases": [
         "chick-fil-A",
         "chick fila",
@@ -298,6 +324,7 @@
       "name": "Chipotle",
       "logo": "chipotle.png",
       "color": "#451400",
+      "category": "restaurant",
       "aliases": [
         "chipotle"
       ]
@@ -307,6 +334,7 @@
       "name": "Costco",
       "logo": "costco.png",
       "color": "#E31837",
+      "category": "department",
       "aliases": [
         "costco"
       ]
@@ -316,6 +344,7 @@
       "name": "Courir",
       "logo": "courir.png",
       "color": "#FFFFFF",
+      "category": "fashion",
       "aliases": [
         "courir",
         "courir sneakers",
@@ -327,6 +356,7 @@
       "name": "Cultura",
       "logo": "cultura.png",
       "color": "#E30613",
+      "category": "leisure",
       "aliases": [
         "cultura"
       ]
@@ -336,6 +366,7 @@
       "name": "CVS",
       "logo": "cvs.png",
       "color": "#CC0000",
+      "category": "health",
       "aliases": [
         "cvs",
         "cvs pharmacy"
@@ -346,6 +377,7 @@
       "name": "Darty",
       "logo": "darty.png",
       "color": "#E30613",
+      "category": "electronics",
       "aliases": [
         "darty"
       ]
@@ -355,6 +387,7 @@
       "name": "Decathlon",
       "logo": "decathlon.png",
       "color": "#0082C3",
+      "category": "sport",
       "aliases": [
         "decathlon"
       ]
@@ -364,6 +397,7 @@
       "name": "DFS Loyal T",
       "logo": "dfs_loyal_t.png",
       "color": "#1A1A1A",
+      "category": "travel",
       "aliases": [
         "dfs",
         "loyal t",
@@ -375,6 +409,7 @@
       "name": "Dick's Sporting Goods",
       "logo": "dicks.png",
       "color": "#046A38",
+      "category": "sport",
       "aliases": [
         "dicks",
         "dick's",
@@ -386,6 +421,7 @@
       "name": "Domino's",
       "logo": "dominos.png",
       "color": "#006491",
+      "category": "restaurant",
       "aliases": [
         "dominos",
         "domino's",
@@ -397,6 +433,7 @@
       "name": "Dunkin'",
       "logo": "dunkin.png",
       "color": "#FF671F",
+      "category": "restaurant",
       "aliases": [
         "dunkin",
         "dunkin donuts",
@@ -408,6 +445,7 @@
       "name": "Eden Park",
       "logo": "eden_park.png",
       "color": "#FFFFFF",
+      "category": "fashion",
       "aliases": [
         "eden park",
         "edenpark",
@@ -419,6 +457,7 @@
       "name": "Elsie Santé",
       "logo": "elsie_sante.png",
       "color": "#F5F0E6",
+      "category": "health",
       "aliases": [
         "elsie",
         "elsie sante",
@@ -432,6 +471,7 @@
       "name": "Etam",
       "logo": "etam.png",
       "color": "#E91E8C",
+      "category": "fashion",
       "aliases": [
         "etam"
       ]
@@ -441,6 +481,7 @@
       "name": "Feuillette",
       "logo": "feuillette.png",
       "color": "#FFFFFF",
+      "category": "restaurant",
       "aliases": [
         "feuillette",
         "boulangerie feuillette",
@@ -454,6 +495,7 @@
       "name": "Flying Blue",
       "logo": "flying_blue.png",
       "color": "#0900B9",
+      "category": "travel",
       "aliases": [
         "flying blue",
         "air france klm"
@@ -464,6 +506,7 @@
       "name": "Flying Tiger",
       "logo": "flying_tiger.png",
       "color": "#E30613",
+      "category": "department",
       "aliases": [
         "flying tiger",
         "flying tiger copenhagen"
@@ -474,6 +517,7 @@
       "name": "Fnac",
       "logo": "fnac.png",
       "color": "#1A1A1A",
+      "category": "electronics",
       "aliases": [
         "fnac",
         "fnac darty"
@@ -484,6 +528,7 @@
       "name": "Fraîcheur d'ici",
       "logo": "fraicheur_dici.png",
       "color": "#000000",
+      "category": "supermarket",
       "aliases": [
         "fraicheur d'ici",
         "fraîcheur d'ici",
@@ -498,6 +543,7 @@
       "name": "Franprix",
       "logo": "franprix.png",
       "color": "#E30613",
+      "category": "supermarket",
       "aliases": [
         "franprix"
       ]
@@ -507,6 +553,7 @@
       "name": "Free",
       "logo": "free.png",
       "color": "#CD1E2F",
+      "category": "services",
       "aliases": [
         "free",
         "free mobile"
@@ -517,6 +564,7 @@
       "name": "Galeries Lafayette",
       "logo": "galeries_lafayette.png",
       "color": "#DAF6FD",
+      "category": "department",
       "aliases": [
         "galeries lafayette",
         "galeries"
@@ -527,6 +575,7 @@
       "name": "Gamecash",
       "logo": "gamecash.png",
       "color": "#FFFFFF",
+      "category": "leisure",
       "aliases": [
         "gamecash",
         "game cash"
@@ -537,6 +586,7 @@
       "name": "Gap",
       "logo": "gap.png",
       "color": "#004B87",
+      "category": "fashion",
       "aliases": [
         "gap"
       ]
@@ -546,6 +596,7 @@
       "name": "Go Sport",
       "logo": "go_sport.png",
       "color": "#0033A0",
+      "category": "sport",
       "aliases": [
         "go sport",
         "gosport"
@@ -556,6 +607,7 @@
       "name": "Grand Frais",
       "logo": "grand_frais.png",
       "color": "#2E7D32",
+      "category": "supermarket",
       "aliases": [
         "grand frais"
       ]
@@ -565,6 +617,7 @@
       "name": "Haribo",
       "logo": "haribo.png",
       "color": "#BFE2F7",
+      "category": "supermarket",
       "aliases": [
         "haribo"
       ]
@@ -574,6 +627,7 @@
       "name": "HEMA",
       "logo": "hema.png",
       "color": "#E30613",
+      "category": "department",
       "aliases": [
         "hema"
       ]
@@ -583,6 +637,7 @@
       "name": "H&M",
       "logo": "hm.png",
       "color": "#E50010",
+      "category": "fashion",
       "aliases": [
         "h&m",
         "hm",
@@ -594,6 +649,7 @@
       "name": "The Home Depot",
       "logo": "home_depot.png",
       "color": "#F96302",
+      "category": "home",
       "aliases": [
         "home depot",
         "the home depot"
@@ -604,6 +660,7 @@
       "name": "IKEA",
       "logo": "ikea.png",
       "color": "#001F5B",
+      "category": "home",
       "aliases": [
         "ikea"
       ]
@@ -613,6 +670,7 @@
       "name": "IKEA Family",
       "logo": "ikea_family.png",
       "color": "#001F5B",
+      "category": "home",
       "aliases": [
         "ikea family"
       ]
@@ -622,6 +680,7 @@
       "name": "Intermarché",
       "logo": "intermarche.png",
       "color": "#F5F0E6",
+      "category": "supermarket",
       "aliases": [
         "intermarche",
         "intermarché",
@@ -633,6 +692,7 @@
       "name": "Intersport",
       "logo": "intersport.png",
       "color": "#FFFFFF",
+      "category": "sport",
       "aliases": [
         "intersport"
       ]
@@ -642,6 +702,7 @@
       "name": "Jardiland",
       "logo": "jardiland.png",
       "color": "#FFFFFF",
+      "category": "home",
       "aliases": [
         "carte jardiland",
         "jardiland",
@@ -653,6 +714,7 @@
       "name": "Jules",
       "logo": "jules.png",
       "color": "#1A1A1A",
+      "category": "fashion",
       "aliases": [
         "jules"
       ]
@@ -662,6 +724,7 @@
       "name": "Kiabi",
       "logo": "kiabi.png",
       "color": "#E30613",
+      "category": "fashion",
       "aliases": [
         "kiabi"
       ]
@@ -671,6 +734,7 @@
       "name": "Kohl's",
       "logo": "kohls.png",
       "color": "#6B2D5B",
+      "category": "department",
       "aliases": [
         "kohls",
         "kohl's"
@@ -681,6 +745,7 @@
       "name": "Kroger",
       "logo": "kroger.png",
       "color": "#0062A4",
+      "category": "supermarket",
       "aliases": [
         "kroger"
       ]
@@ -690,6 +755,7 @@
       "name": "La Grande Récré",
       "logo": "la_grande_recre.png",
       "color": "#FFFFFF",
+      "category": "kids",
       "aliases": [
         "la grande recre",
         "la grande récré",
@@ -702,6 +768,7 @@
       "name": "La Halle",
       "logo": "la_halle.png",
       "color": "#FFFFFF",
+      "category": "fashion",
       "aliases": [
         "la halle",
         "lahalle",
@@ -716,6 +783,7 @@
       "name": "La Poste",
       "logo": "la_poste.png",
       "color": "#003DA5",
+      "category": "services",
       "aliases": [
         "la poste",
         "laposte"
@@ -726,6 +794,7 @@
       "name": "Leader Price",
       "logo": "leader_price.png",
       "color": "#E30613",
+      "category": "supermarket",
       "aliases": [
         "leader price",
         "leaderprice"
@@ -736,6 +805,7 @@
       "name": "E.Leclerc",
       "logo": "leclerc.png",
       "color": "#F5F0E6",
+      "category": "supermarket",
       "aliases": [
         "leclerc",
         "e.leclerc",
@@ -748,6 +818,7 @@
       "name": "LEGO",
       "logo": "lego.png",
       "color": "#E3000B",
+      "category": "kids",
       "aliases": [
         "lego",
         "lego store"
@@ -758,6 +829,7 @@
       "name": "Leroy Merlin",
       "logo": "leroy_merlin.png",
       "color": "#009639",
+      "category": "home",
       "aliases": [
         "leroy merlin",
         "leroymerlin"
@@ -768,6 +840,7 @@
       "name": "Lidl",
       "logo": "lidl.png",
       "color": "#0050AA",
+      "category": "supermarket",
       "aliases": [
         "lidl"
       ]
@@ -777,6 +850,7 @@
       "name": "Loblaws",
       "logo": "loblaws.png",
       "color": "#E31837",
+      "category": "supermarket",
       "aliases": [
         "loblaws",
         "loblaw"
@@ -787,6 +861,7 @@
       "name": "Lolly's",
       "logo": "lollys.png",
       "color": "#FF0052",
+      "category": "supermarket",
       "aliases": [
         "lollys",
         "lolly's",
@@ -798,6 +873,7 @@
       "name": "Lowe's",
       "logo": "lowes.png",
       "color": "#004990",
+      "category": "home",
       "aliases": [
         "lowes",
         "lowe's"
@@ -808,6 +884,7 @@
       "name": "Macy's",
       "logo": "macys.png",
       "color": "#E21A2C",
+      "category": "department",
       "aliases": [
         "macys",
         "macy's"
@@ -818,6 +895,7 @@
       "name": "Maisons du Monde",
       "logo": "maison_du_monde.png",
       "color": "#1A1A1A",
+      "category": "home",
       "aliases": [
         "maisons du monde",
         "maison du monde"
@@ -828,6 +906,7 @@
       "name": "Marionnaud",
       "logo": "marionnaud.png",
       "color": "#6F2584",
+      "category": "beauty",
       "aliases": [
         "marionnaud"
       ]
@@ -837,6 +916,7 @@
       "name": "McDonald's",
       "logo": "mcdonalds.png",
       "color": "#264F36",
+      "category": "restaurant",
       "aliases": [
         "mcdonalds",
         "mcdonald's",
@@ -849,6 +929,7 @@
       "name": "McDonald's (US)",
       "logo": "mcdonalds_us.png",
       "color": "#FFC72C",
+      "category": "restaurant",
       "aliases": [
         "mcdonalds us"
       ]
@@ -858,6 +939,7 @@
       "name": "Micromania",
       "logo": "micromania.png",
       "color": "#E31C23",
+      "category": "leisure",
       "aliases": [
         "micromania",
         "micromania zing"
@@ -868,6 +950,7 @@
       "name": "Midas",
       "logo": "midas.png",
       "color": "#E30613",
+      "category": "auto",
       "aliases": [
         "midas"
       ]
@@ -877,6 +960,7 @@
       "name": "Mondial Tissus",
       "logo": "mondial_tissus.png",
       "color": "#F5F0E6",
+      "category": "home",
       "aliases": [
         "mondial tissus",
         "mondialtissus",
@@ -888,6 +972,7 @@
       "name": "Monoprix",
       "logo": "monoprix.png",
       "color": "#F2F2F2",
+      "category": "supermarket",
       "aliases": [
         "monoprix"
       ]
@@ -897,6 +982,7 @@
       "name": "MS Mode",
       "logo": "ms_mode.png",
       "color": "#FFFFFF",
+      "category": "fashion",
       "aliases": [
         "ms mode",
         "msmode",
@@ -909,6 +995,7 @@
       "name": "Naturalia",
       "logo": "naturalia.png",
       "color": "#4A7C23",
+      "category": "supermarket",
       "aliases": [
         "naturalia"
       ]
@@ -918,6 +1005,7 @@
       "name": "Nature & Découvertes",
       "logo": "nature_decouvertes.png",
       "color": "#4A7C23",
+      "category": "leisure",
       "aliases": [
         "nature et decouvertes",
         "nature & decouvertes",
@@ -929,6 +1017,7 @@
       "name": "Netto",
       "logo": "netto.png",
       "color": "#FFD100",
+      "category": "supermarket",
       "aliases": [
         "netto"
       ]
@@ -938,6 +1027,7 @@
       "name": "Nike",
       "logo": "nike.png",
       "color": "#111111",
+      "category": "sport",
       "aliases": [
         "nike"
       ]
@@ -947,6 +1037,7 @@
       "name": "Nocibé",
       "logo": "nocibe.png",
       "color": "#E91E8C",
+      "category": "beauty",
       "aliases": [
         "nocibe",
         "nocibé"
@@ -957,6 +1048,7 @@
       "name": "Nordstrom",
       "logo": "nordstrom.png",
       "color": "#1A1A1A",
+      "category": "department",
       "aliases": [
         "nordstrom"
       ]
@@ -966,6 +1058,7 @@
       "name": "Normal",
       "logo": "normal.png",
       "color": "#1A1A1A",
+      "category": "department",
       "aliases": [
         "normal"
       ]
@@ -975,6 +1068,7 @@
       "name": "Old Navy",
       "logo": "old_navy.png",
       "color": "#00205B",
+      "category": "fashion",
       "aliases": [
         "old navy"
       ]
@@ -984,6 +1078,7 @@
       "name": "Orange",
       "logo": "orange.png",
       "color": "#FF7900",
+      "category": "services",
       "aliases": [
         "orange"
       ]
@@ -993,6 +1088,7 @@
       "name": "Panera Bread",
       "logo": "panera.png",
       "color": "#3A7D44",
+      "category": "restaurant",
       "aliases": [
         "panera",
         "panera bread"
@@ -1003,6 +1099,7 @@
       "name": "Pass'commerces Coutrillon",
       "logo": "pass_commerces_coutrillon.png",
       "color": "#281478",
+      "category": "local",
       "aliases": [
         "pass commerces coutrillon",
         "pass'commerces",
@@ -1016,6 +1113,7 @@
       "name": "Paul",
       "logo": "paul.png",
       "color": "#F2F2F2",
+      "category": "restaurant",
       "aliases": [
         "paul"
       ]
@@ -1025,6 +1123,7 @@
       "name": "Picard",
       "logo": "picard.png",
       "color": "#E8F4FA",
+      "category": "supermarket",
       "aliases": [
         "picard",
         "picard surgélés"
@@ -1035,6 +1134,7 @@
       "name": "Primark",
       "logo": "primark.png",
       "color": "#009FE3",
+      "category": "fashion",
       "aliases": [
         "primark"
       ]
@@ -1044,6 +1144,7 @@
       "name": "Promod",
       "logo": "promod.png",
       "color": "#E91E8C",
+      "category": "fashion",
       "aliases": [
         "promod"
       ]
@@ -1053,6 +1154,7 @@
       "name": "Publix",
       "logo": "publix.png",
       "color": "#3D8545",
+      "category": "supermarket",
       "aliases": [
         "publix"
       ]
@@ -1062,6 +1164,7 @@
       "name": "REI",
       "logo": "rei.png",
       "color": "#1A1A1A",
+      "category": "sport",
       "aliases": [
         "rei"
       ]
@@ -1071,6 +1174,7 @@
       "name": "Rite Aid",
       "logo": "rite_aid.png",
       "color": "#C8102E",
+      "category": "health",
       "aliases": [
         "rite aid"
       ]
@@ -1080,6 +1184,7 @@
       "name": "Rituals",
       "logo": "rituals.png",
       "color": "#1A1A1A",
+      "category": "beauty",
       "aliases": [
         "rituals"
       ]
@@ -1089,6 +1194,7 @@
       "name": "Safeway",
       "logo": "safeway.png",
       "color": "#E31837",
+      "category": "supermarket",
       "aliases": [
         "safeway"
       ]
@@ -1098,6 +1204,7 @@
       "name": "Sam's Club",
       "logo": "sams_club.png",
       "color": "#0071CE",
+      "category": "department",
       "aliases": [
         "sams club",
         "sam's club"
@@ -1108,6 +1215,7 @@
       "name": "Sephora",
       "logo": "sephora.png",
       "color": "#000000",
+      "category": "beauty",
       "aliases": [
         "sephora"
       ]
@@ -1117,6 +1225,7 @@
       "name": "SFR",
       "logo": "sfr.png",
       "color": "#E30613",
+      "category": "services",
       "aliases": [
         "sfr"
       ]
@@ -1126,6 +1235,7 @@
       "name": "SNCF",
       "logo": "sncf.png",
       "color": "#E30613",
+      "category": "travel",
       "aliases": [
         "sncf",
         "voyage sncf"
@@ -1136,6 +1246,7 @@
       "name": "SPAR",
       "logo": "spar.png",
       "color": "#009639",
+      "category": "supermarket",
       "aliases": [
         "spar"
       ]
@@ -1145,6 +1256,7 @@
       "name": "Sport 2000",
       "logo": "sport_2000.png",
       "color": "#E30613",
+      "category": "sport",
       "aliases": [
         "sport 2000",
         "sport2000"
@@ -1155,6 +1267,7 @@
       "name": "Starbucks",
       "logo": "starbucks.png",
       "color": "#00704A",
+      "category": "restaurant",
       "aliases": [
         "starbucks"
       ]
@@ -1164,6 +1277,7 @@
       "name": "Subway",
       "logo": "subway.png",
       "color": "#008C15",
+      "category": "restaurant",
       "aliases": [
         "subway"
       ]
@@ -1173,6 +1287,7 @@
       "name": "Système U",
       "logo": "systeme_u.png",
       "color": "#F2F2F2",
+      "category": "supermarket",
       "aliases": [
         "systeme u",
         "système u",
@@ -1186,6 +1301,7 @@
       "name": "Target",
       "logo": "target.png",
       "color": "#CC0000",
+      "category": "department",
       "aliases": [
         "target"
       ]
@@ -1195,6 +1311,7 @@
       "name": "T.J.Maxx",
       "logo": "tjmaxx.png",
       "color": "#D50032",
+      "category": "fashion",
       "aliases": [
         "tj maxx",
         "tjmaxx",
@@ -1206,6 +1323,7 @@
       "name": "Tommy Hilfiger",
       "logo": "tommy_hilfiger.png",
       "color": "#FFFFFF",
+      "category": "fashion",
       "aliases": [
         "tommy hilfiger",
         "tommy hilfigger",
@@ -1219,6 +1337,7 @@
       "name": "TotalEnergies",
       "logo": "totalenergies.png",
       "color": "#F2F2F2",
+      "category": "auto",
       "aliases": [
         "total",
         "totalenergies",
@@ -1230,6 +1349,7 @@
       "name": "Truffaut",
       "logo": "truffaut.png",
       "color": "#FFFFFF",
+      "category": "home",
       "aliases": [
         "truffaut",
         "jardineries truffaut"
@@ -1240,6 +1360,7 @@
       "name": "Turkish Airlines",
       "logo": "turkish_airlines.png",
       "color": "#CF181F",
+      "category": "travel",
       "aliases": [
         "turkish airlines",
         "thy",
@@ -1252,6 +1373,7 @@
       "name": "UGC",
       "logo": "ugc.png",
       "color": "#00134D",
+      "category": "leisure",
       "aliases": [
         "ugc",
         "ugc cinema",
@@ -1268,6 +1390,7 @@
       "name": "Ulta Beauty",
       "logo": "ulta.png",
       "color": "#F773AA",
+      "category": "beauty",
       "aliases": [
         "ulta",
         "ulta beauty"
@@ -1278,6 +1401,7 @@
       "name": "Uniqlo",
       "logo": "uniqlo.png",
       "color": "#E60012",
+      "category": "fashion",
       "aliases": [
         "uniqlo"
       ]
@@ -1287,6 +1411,7 @@
       "name": "Venta Peio",
       "logo": "venta_peio.png",
       "color": "#FDFBF3",
+      "category": "supermarket",
       "aliases": [
         "venta peio",
         "venta peïo",
@@ -1300,6 +1425,7 @@
       "name": "Walgreens",
       "logo": "walgreens.png",
       "color": "#E31837",
+      "category": "health",
       "aliases": [
         "walgreens"
       ]
@@ -1309,6 +1435,7 @@
       "name": "Walmart",
       "logo": "walmart.png",
       "color": "#0071CE",
+      "category": "supermarket",
       "aliases": [
         "walmart"
       ]
@@ -1318,6 +1445,7 @@
       "name": "Weldom",
       "logo": "weldom.png",
       "color": "#F5F0E6",
+      "category": "home",
       "aliases": [
         "weldom",
         "carte weldom",
@@ -1329,6 +1457,7 @@
       "name": "Whole Foods",
       "logo": "whole_foods.png",
       "color": "#00674F",
+      "category": "supermarket",
       "aliases": [
         "whole foods",
         "whole foods market"
@@ -1339,6 +1468,7 @@
       "name": "Yves Rocher",
       "logo": "yves_rocher_v2.png",
       "color": "#FFFFFF",
+      "category": "beauty",
       "aliases": [
         "yves rocher"
       ]
@@ -1348,6 +1478,7 @@
       "name": "Zara",
       "logo": "zara.png",
       "color": "#1A1A1A",
+      "category": "fashion",
       "aliases": [
         "zara"
       ]

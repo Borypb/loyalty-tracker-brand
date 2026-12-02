@@ -23,6 +23,7 @@ logos/
       "name": "Fnac",
       "logo": "fnac.png",
       "color": "#1A1A1A",
+      "category": "electronics",
       "aliases": ["fnac", "fnac darty"]
     }
   ]
@@ -33,6 +34,13 @@ logos/
 - `name` : display name  
 - `logo` : filename inside `logos/`  
 - `color` : brand accent (hex)  
+- `category` : category picked in the app when the brand is accepted (the user can change it):  
+  `supermarket` (Alimentation), `restaurant` (Restauration), `fashion` (Mode), `beauty` (Beauté & bien-être),
+  `health` (Santé & optique), `sport` (Sport), `home` (Maison & jardin), `electronics` (High-tech),
+  `leisure` (Culture & loisirs), `kids` (Enfants & jouets), `pets` (Animaux), `department` (Grands magasins & bazar),
+  `travel` (Voyages & hôtels), `auto` (Auto & carburant), `services` (Télécoms & services),
+  `local` (Commerces de proximité), `membership` (Adhésions & abonnements), `other` (Autre).  
+  An id the app does not know yet is shown as « Autre », so new categories can be added here at any time.  
 - `aliases` : alternative spellings matched when the user types a store name  
 
 ## How the app uses it
